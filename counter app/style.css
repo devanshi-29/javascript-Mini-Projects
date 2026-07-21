@@ -1,0 +1,33 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    padding:40px;
+}
+main{
+    padding:30px;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:40px;
+}
+header h1{
+    text-align: center;
+}
+.buttons{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap:40px;
+}
+
+.buttons button{
+    padding:10px;
+    border-radius:10px;
+    height: 35px;
+    width:90px;
+}
+
