@@ -5,7 +5,7 @@ A simple Character Counter built using HTML, CSS, and JavaScript. It updates the
 ## ✨ Features
 
 - Live character counting
-- Live word counting
+- Live word counting30
 - Handles multiple spaces correctly
 - Clean and responsive UI
 

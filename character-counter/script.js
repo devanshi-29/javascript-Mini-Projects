@@ -4,8 +4,7 @@ const wordCount=document.querySelector(".word-count");
 
 text.addEventListener("input",function(){
     let len=text.value.length;
-    let currcount=len;
-    chCount.textContent=currcount; 
+    chCount.textContent=len; 
     let arr=text.value.split(" ");
     let words=arr.filter(function(curr){
        return curr != "" ;
