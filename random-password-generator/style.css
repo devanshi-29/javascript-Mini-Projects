@@ -1,0 +1,61 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    display:flex;
+    flex-direction: column;
+    padding:20px;
+    gap:30px;
+}
+
+header h1{
+    text-align: center;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:30px;
+}
+
+.pass-area{
+    display:flex;
+    gap:15px;
+}
+
+.button{
+    padding:5px 20px;
+    border-radius: 5px;
+    border:1px solid black;
+    cursor:pointer;
+    height:40px;
+}
+
+.button:hover{
+    background-color: black;
+    color:white;
+    border:1px solid white;
+}
+
+
+
+#password{
+    padding: 5px 20px;
+    height:40px;
+    width: 500px;
+}
+
+main p{
+    font-size: 20px;
+}
+
+#pass-length{
+    padding :5px 10px;
+    height:25px;
+    width:50px;
+}
