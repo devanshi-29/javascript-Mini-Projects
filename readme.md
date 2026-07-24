@@ -55,3 +55,9 @@ Each project is built from scratch to gain hands-on experience with JavaScript c
 ---
 
 ⭐ More projects will be added as I continue my JavaScript learning journey.
+
+## 👩‍💻 Author
+
+**Devanshi Shishodia**
+
+GitHub: https://github.com/devanshi-29
