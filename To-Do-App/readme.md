@@ -27,10 +27,6 @@ todo-app/
 └── README.md
 ```
 
-## 📸 Preview
-
-Add your project screenshot here.
-
 ## 📖 What I Learned
 
 - DOM Manipulation
