@@ -28,7 +28,7 @@ main{
     gap:15px;
 }
 
-.button{
+button{
     padding:5px 20px;
     border-radius: 5px;
     border:1px solid black;
@@ -36,7 +36,7 @@ main{
     height:40px;
 }
 
-.button:hover{
+button:hover{
     background-color: black;
     color:white;
     border:1px solid white;
@@ -57,5 +57,5 @@ main p{
 #pass-length{
     padding :5px 10px;
     height:25px;
-    width:50px;
+    width:60px;
 }
