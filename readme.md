@@ -16,12 +16,12 @@ A collection of JavaScript mini projects built to strengthen core JavaScript con
 
 ## 🚀 Projects
 
-- ✅ Counter App
-- ⏳ Character Counter
-- ⏳ Todo App
-- ⏳ Search Filter
-- ⏳ Notes App (Local Storage)
-- ⏳ Weather App (API)
+-  Counter App
+-  Character Counter
+-  Todo App
+-  Random Password Generator
+-  Digital Clock
+-  Calculator
 
 ---
 
