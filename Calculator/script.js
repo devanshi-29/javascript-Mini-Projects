@@ -18,9 +18,19 @@ buttons.forEach(function(button){
             }
         }
 
-        //avoid multiple decimals
+        //avoid multiple decimals in display
         if(val==="." && display.value.includes("."))
             return;
+
+        //avoid multiple decimals in same number
+
+        if(val===".")
+        {
+            let lastnum=display.value.split(/[+*/-]/).pop();
+            if(lastnum.includes(".")) return;
+        }
+
+        
         display.value+=val;
     });
 });
